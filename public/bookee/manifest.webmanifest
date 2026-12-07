@@ -1,6 +1,6 @@
 {
-  "name": "책방 · 함께 읽는 대여카드",
-  "short_name": "책방",
+  "name": "bookee 부키 · 함께 읽는 대여카드",
+  "short_name": "bookee",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

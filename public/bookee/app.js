@@ -1,4 +1,4 @@
-/* 책방 — 함께 읽는 대여카드 (web prototype)
+/* bookee 부키 — 함께 읽는 대여카드 (web prototype)
  * Static, no build step. State lives in this browser's localStorage only. */
 (function () {
   'use strict';
@@ -205,7 +205,7 @@
     if (!pick) pick = me();
     var c = CHARS[pick], idx = ORDER.indexOf(pick) + 1;
     return '<main class="screen no-nav">' +
-      header({ left: '<span class="circle" style="font-size:12px;font-weight:900">1/2</span>', eyebrow: 'STEP 1 / 2',
+      header({ left: '<span class="circle" style="font-size:12px;font-weight:900">1/2</span>', eyebrow: 'BOOKEE · STEP 1 / 2',
         right: S.char ? '<a class="circle" href="#shelf" aria-label="닫기">' + ic('<path d="M6 6l12 12M18 6L6 18"/>') + '</a>' : '',
         t1: '함께 읽을 친구를', t2: '골라주세요' }) +
       '<section class="hero" style="background:' + c.tint + '">' +
